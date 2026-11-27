@@ -2,7 +2,7 @@
 
 <h1 align="center">👾 Shambhavi Tripathi</h1>
 
-<h3 align="center">Full Stack Developer | React • JavaScript • TypeScript | UI/UX Designer | Problem Solving</h3>
+<h3 align="center">Full Stack Developer | React • JavaScript • TypeScript | Databases | MongoDB | MySQL| Problem Solving</h3>
 
 <p align="center">
 ✨ Let us Build Something Amazing Together! ✨
